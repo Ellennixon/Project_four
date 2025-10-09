@@ -56,15 +56,6 @@ I’m still learning, so I’ll keep improving this project. Some things I want 
 
 ---
 
-## 📂 How to run it  
-1. Clone the repo  
-   ```bash
-   git clone https://github.com/ellennixon/weekly-health-dashboard.git
-   ```
-2. Open the folder
-3. Run index.html in any browser
-
----
 
 ## 💡 Closing note
 
